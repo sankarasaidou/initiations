@@ -1,0 +1,58 @@
+# Mon Projet Final en Science des Données
+## Introduction  
+#Ce notebook est un projet final pour le cours de science des données. 
+#Il couvre plusieurs concepts comme les langages, les bibliothèques, et des exemples de calculs.
+
+## Langages de la Science des Données  
+Les principaux langages utilisés en science des données sont :  
+- Python  
+- R  
+- SQL  
+- Julia  
+- Scala  
+
+
+## Outils de Science des Données  
+
+| Outil              | Utilisation               |  
+|--------------------|--------------------------|  
+| Jupyter Notebook  | Développement et analyse  |  
+| RStudio          | Analyse statistique       |  
+| Apache Spark     | Big Data                   |  
+| TensorFlow       | Apprentissage automatique  |  
+| Tableau          | Visualisation des données  |  
+
+
+
+## Exemples d'Expressions Arithmétiques  
+#Quelques exemples de calculs :  
+Addition = 5 + 3   
+Addition
+
+Multiplication = 4 * 2 
+Multiplication
+
+Division = 10 / 2
+Division
+
+
+# Multiplication et addition
+a = 5
+b = 3
+result = (a * b) + 2
+result
+
+
+# Conversion des minutes en heures
+minutes = 120
+heures = minutes / 60
+heures
+
+## Objectifs  
+Ce projet vise à :  
+- Présenter les concepts de la science des données  
+- Montrer comment utiliser Jupyter Notebook  
+- Fournir des exemples pratiques de code  
+## Auteur  
+Nom : SANKARA Saïdou  
+
